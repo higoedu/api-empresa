@@ -1,4 +1,4 @@
-package br.com.higodev.api_empresa;
+package br.com.higodev.apiempresa;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

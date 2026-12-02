@@ -1,4 +1,4 @@
-package br.com.higodev.api_empresa;
+package br.com.higodev.apiempresa;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
